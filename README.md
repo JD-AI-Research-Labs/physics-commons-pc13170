@@ -4,7 +4,15 @@ Proposed solution of [Physics Commons PC-13170](https://openrsi.foundation/openr
 
 **Answer.** Yes. At sufficiently low positive temperature, three prescribed colors and free boundary sites suffice. A deterministic exhaustion can produce exactly the equally weighted mixture of the two opposite interface states.
 
-## Statement and scope
+## Joint law of colors and height
+
+[Bo Chen, issue 9443](https://github.com/OpenRSI-Foundation/physics-commons/issues/9443) also answers the original question and gives arbitrary mixtures on a fixed plane. Our [extension](mixtures.md) allows a different location for that plane in each component. For every $q\ge3$ and all sufficiently large finite $\beta$ depending only on $q$, any joint mixture of the pure phases and the horizontally oriented Dobrushin states at **all integer heights** is attainable. The heights need no tail bound. This uses increasing deterministic volumes of unrestricted shape, free sites and pins from a palette containing the component colors and at least three colors.
+
+Read [the joint construction](mixtures.md), [the selection of colors](selector.md) and [the comparison at a chosen height](heights.md) for a finite height interval. The [uniform estimate](uniform.md) then gives one temperature threshold for every interval and removes finite support by approximation. The original single-plane proof below supplies the local estimates used throughout.
+
+**Two pin colors.** [The classification](bicolor.md) applies also to $q=2$. Restrict the boundary palette to colors 1 and 2 and free sites. Among mixtures of their pure phases and the Dobrushin states in these colors on the three coordinate axes, a mixture is attainable at sufficiently low temperature exactly when all positive-weight interfaces have the same normal axis and orientation. Their heights and the pure weights are arbitrary. This statement concerns this specified family of states.
+
+## Statement and scope of the original result
 
 Use the zero-field nearest-neighbor $q$-state Potts model on $\mathbb Z^3$ with edge weight $\exp(\beta\mathbf1_{\{\sigma_i=\sigma_j\}})$. A free exterior site contributes no interaction. For the standard Dobrushin condition use color 1 on $z\ge0$ and color 2 on $z<0$. Let $P^{12}$ be a local limit along centered cubes with this condition, and $P^{21}$ its image under the exchange of colors 1 and 2.
 
@@ -29,4 +37,4 @@ Now increase $R$. Inside $Q_R$ there are no missing sites. The common cube for t
 
 For an explicit order of choices, at step $j$ require total variation error below $1/j$ in the cube of radius $j$. First choose $R$ large enough for the final comparison and larger than the horizontal extent of the entire preceding finite system. Then choose the bridge count, the pin count, and finally the chamber size sufficiently large, in that order, using [the iterated limits](chambers.md#3-the-resulting-color-weights). Use error budgets adding to less than $1/j$. The new central chambers contain the preceding finite system outside the gap, and the enlarged opening contains all its old gap sites. This gives nested volumes and convergence on every finite set. Every boundary is deterministic. The randomness of the two orientations comes from the spin law.
 
-See the [research notes](log.md) for attribution and checks. This is an analytic proof for expert review. Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the derivation, writing and checks. Original material is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Linked works retain their own licenses.
+See the [research notes](log.md) for attribution and checks. This is an analytic proof for expert review. Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the derivation, writing and checks. Original text and results are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Python program is under [Apache 2.0](LICENSES/Apache-2.0.txt). Linked works retain their own licenses.
